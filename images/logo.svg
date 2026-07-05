@@ -1,0 +1,13 @@
+<svg width="170" height="34" viewBox="0 0 170 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text {
+      font-family: "Azeret Mono", ui-monospace, Menlo, Consolas, monospace;
+      font-weight: 900;
+      letter-spacing: -1px;
+      fill: #f7f8f9;
+    }
+  </style>
+  <text x="0" y="14" font-size="16">MAJID</text>
+  <text x="0" y="30" font-size="16">ZAFER</text>
+  <text x="92" y="30" font-size="16">LAB</text>
+</svg>

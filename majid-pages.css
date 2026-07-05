@@ -1,0 +1,51 @@
+.mz-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+  margin: 0 0 2rem;
+  pointer-events: auto;
+}
+
+.mz-nav a {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.mz-nav a::before {
+  content: "[";
+}
+
+.mz-nav a::after {
+  content: "]";
+}
+
+.mz-nav a.is-active,
+.mz-nav a:hover {
+  text-decoration: underline;
+}
+
+.mz-page-title {
+  margin-bottom: 0.5rem;
+}
+
+.mz-page-body p {
+  margin-bottom: 2rem;
+}
+
+.mz-page-body .mz-kicker {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.mz-home-link {
+  margin-top: 2rem;
+  display: inline-block;
+  font-weight: 700;
+  text-transform: uppercase;
+  pointer-events: auto;
+}
+
+.mz-home-link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node -e \"console.log('Static site: no build step required')\""
+  },
+  "dependencies": {
+    "vite": "^7.0.0"
+  }
+}
